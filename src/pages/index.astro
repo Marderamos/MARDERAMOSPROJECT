@@ -1,11 +1,23 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+
 
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
 <Layout>
-	<Welcome />
+	<main class="bg-[#FFFAF0] h-screen">
+		<Header/>
+		<div class="relative h-full">
+			<img class="absolute bottom-0 left-0" src="/src/assets/img/bg.png" alt="">
+			<div class="flex flex-row items-center justify-center gap-10">
+				<img src="/src/assets/img/logoVerde.png" alt="Logo">
+				<h2 class="text-[#90A67E] text-5xl">Un océano de flores <br>para cada ocasión</h2>
+			</div>
+			<p class="text-center text-[#693B20] text-xl">Explora nuestros ramos y llévate el detalle perfecto.</p>
+		</div>
+	</main>
+	
 </Layout>
