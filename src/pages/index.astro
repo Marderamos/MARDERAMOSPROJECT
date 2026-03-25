@@ -1,6 +1,15 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
+import Main from '../components/Main.astro';
+import Video from '../components/Video.astro';
+import Productos from '../components/Products.astro';
+import Services from '../components/Services.astro';
+import Blog from '../components/Blog.astro';
+import Slogan from '../components/Slogan.astro';
+import Nosotras from '../components/Nosotras.astro';
+import ContactUs from '../components/ContactUs.astro';
+
 
 
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
@@ -10,14 +19,17 @@ import Header from '../components/Header.astro';
 <Layout>
 	<main class="bg-[#FFFAF0] h-screen">
 		<Header/>
-		<div class="relative h-full">
-			<img class="absolute bottom-0 left-0" src="/src/assets/img/bg.png" alt="">
-			<div class="flex flex-row items-center justify-center gap-10">
-				<img src="/src/assets/img/logoVerde.png" alt="Logo">
-				<h2 class="text-[#90A67E] text-5xl">Un océano de flores <br>para cada ocasión</h2>
-			</div>
-			<p class="text-center text-[#693B20] text-xl">Explora nuestros ramos y llévate el detalle perfecto.</p>
+		<Main/>
+		<Video/>
+		<Productos/>
+		<Services/>
+		<Blog/>
+		<Slogan/>
+		<Nosotras/>
+		<ContactUs/>
+
+		<div class="relative bg-red-500">
+			<img class="fixed bottom-5" src="/src/assets/img/whatsapp.svg" alt="">
 		</div>
 	</main>
-	
 </Layout>

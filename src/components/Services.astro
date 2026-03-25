@@ -1,0 +1,39 @@
+---
+import CardServices from "./CardServices.astro";
+
+const services = [ 
+    {
+        img: "/src/assets/img/fondoProductos.png",
+        title: "Adornos para Eventos",
+        description: "Our ceremony will be held in the garden of Solana Gardens, surrounded by greenery, soft blooms, and the people we love most."
+    },
+    {
+        img: "/src/assets/img/fondoProductos.png",
+        title: "Adornos para Eventos",
+        description: "We’ll move straight into cocktails and an alfresco dinner under the trees. Expect an easygoing atmosphere, lots of laughter, and a few surprises."
+    },
+    {
+        img: "/src/assets/img/fondoProductos.png",
+        title: "Adornos para Eventos",
+        description: "Garden formal. Think flowy, breathable fabrics and shoes that work on grass. We recommend bringing a light layer for the evening breeze."
+    }
+
+]
+---
+
+<div class="bg-[#FFFAF0] p-20 ">
+    <h2 class="text-[#90A67E] text-6xl text-center mb-10">Servicios</h2>
+    <div class="flex flex-row justify-evenly">
+        {
+            services.map((services) => (
+                <CardServices
+                img={services.img}
+                title={services.title}
+                description={services.description}
+                />
+            ))
+        }
+    </div>
+
+</div>
+
